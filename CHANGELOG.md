@@ -1,6 +1,10 @@
 # TypeWhisper Changelog
 
-## [Workflows, Recorder, Dictionary, Models, and API Token] - {PR_MERGE_DATE}
+## [Fix Duration Rounding] - 2026-12-24
+
+- Search History no longer shows durations such as "60.0s" or "1m 60s"; they read "1m 0s" and "2m 0s"
+
+## [Workflows, Recorder, Dictionary, Models, and API Token] - 2026-10-08
 
 - Add Dictate with Workflow to start a dictation that uses a specific workflow
 - Rename Switch Profile to Manage Workflows, since TypeWhisper profiles are now workflows, and start a dictation with the selected workflow from there
